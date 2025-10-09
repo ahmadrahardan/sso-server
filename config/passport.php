@@ -15,6 +15,8 @@ return [
 
     'guard' => 'web',
 
+    'view' => 'passport::authorize',
+
     /*
     |--------------------------------------------------------------------------
     | Encryption Keys

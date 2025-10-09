@@ -13,7 +13,7 @@ class AuthServiceProvider extends ServiceProvider
     {
         $this->registerPolicies();
 
-        // HAPUS: Passport::routes();
+        Passport::authorizationView('auth.oauth.authorize');
 
         // (opsional) scope
         Passport::tokensCan([
